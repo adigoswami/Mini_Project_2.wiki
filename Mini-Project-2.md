@@ -90,7 +90,8 @@ Following is the output:
 ### Challenges
 * First, if you'll encounter _C_ 'The discretized battery levels', it does not come straightforward. Then the use of different notation _k_<sub>_i_</sub> makes it really hard to grasp the concept and understand the equations.
 * The notation could have been a bit easier. 
-* Some guidance on using the solver could have been really helpful and timesaver.
+* Some guidance on using the solver could have been really helpful and timesaver. 
+* Some takeaways for future use: try to generate the matrix such that there is no space after every row of the matrix. Do not generate the cluster input for the solver where the index starts at '0'. 
 * Not much information is provided on UGV.
 * Sometimes the notations are not consistent which creates confusion.
 
