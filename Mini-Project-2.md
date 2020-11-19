@@ -88,7 +88,7 @@ Following is the output:
 ![GNLS Output](https://github.com/adigoswami/Mini_Project_2/blob/master/Images/Figure%207.png)
 
 ### Challenges
-* First, if you'll encounter _C_ 'The discretized battery levels', it does not come straightforward.
+* First, if you'll encounter _C_ 'The discretized battery levels', it does not come straightforward. Then the use of different notation _k_<sub>_i_</sub> makes it really hard to grasp the concept and understand the equations.
 * The notation could have been a bit easier. 
 * Some guidance on using the solver could have been really helpful and timesaver.
 * Not much information is provided on UGV.
