@@ -26,3 +26,5 @@ Some assumptions that were made are as following:
 * The battery discharges at a unit rate (one unit per unit time and per unit distance traveled).
 * The battery gets recharged at a rate of r units per unit time.
 * The UGV has unlimited fuel/battery capacity.
+
+Since it is assumed that the UAV travels with unit speed, we can use time and distance interchangeably. The terms, _t_<sub>_TO_</sub> and _t_<sub>_L_</sub>, are used to represent the time taken by the UAV to take-off from the UGV to reach the fixed-altitude plane and land from this plane onto the UGV, respectively. The battery capacity has been discretized into _C_ levels.
