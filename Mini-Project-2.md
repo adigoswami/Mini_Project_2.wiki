@@ -15,7 +15,14 @@ Please refer https://github.com/adigoswami/MiniProject1/wiki/Coverage-of-an-Envi
 
 The input to this algorithm is a set of n boustrophedon cells that need to be covered by the UAV. A boustrophedon cell is a rectangular strip whose width is equal to the diameter of the field-of-view (FOV) of the sensor onboard the robot. An example is shown in Figure 1 and a larger example is shown in Figure 2.
 ![Figure 1](https://github.com/adigoswami/Mini_Project_2/blob/master/Images/Figure%201.png)
-             Figure 1
 
 ![Figure 2](https://github.com/adigoswami/Mini_Project_2/blob/master/Images/Figure%202.png)
-             Figure 2
+
+#### Assumptions
+Some assumptions that were made are as following:
+* The UAV has an initial battery charge of 100%.
+* The UAV flies at a fixed-altitude plane when covering a boustrophedon cell.
+* The UAV travels at unit speed.
+* The battery discharges at a unit rate (one unit per unit time and per unit distance traveled).
+* The battery gets recharged at a rate of r units per unit time.
+* The UGV has unlimited fuel/battery capacity.
