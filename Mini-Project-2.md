@@ -15,4 +15,6 @@ Please refer https://github.com/adigoswami/MiniProject1/wiki/Coverage-of-an-Envi
 
 The input to this algorithm is a set of n boustrophedon cells that need to be covered by the UAV. A boustrophedon cell is a rectangular strip whose width is equal to the diameter of the field-of-view (FOV) of the sensor onboard the robot. An example is shown in Figure 1 and a larger example is shown in Figure 2.
 ![Figure 1](https://github.com/adigoswami/Mini_Project_2/blob/master/Images/Figure%201.png)
+Figure 1
 ![Figure 2](https://github.com/adigoswami/Mini_Project_2/blob/master/Images/Figure%202.png)
+Figure 2
