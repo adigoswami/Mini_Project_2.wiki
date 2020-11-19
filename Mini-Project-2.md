@@ -3,3 +3,8 @@
 * Lambros Mertzanis
 ## Topic
 "Coverage of an Environment Using Energy-Constrained Unmanned Aerial Vehicles." by *Kevin Yu, Jason M. O’Kane, and Pratap Tokekar*
+
+This webpage shows the results of the implementation of an algorithm from one of the research papers discussed in mini-project 1. In the paper, "Coverage of an Environment Using Energy-Constrained Unmanned Aerial Vehicles", the problem of covering an environment, a set of boustrophedon cells, using an Unmanned Aerial Vehicle (UAV) with a limited battery capacity is studied.
+
+The authors considered a scenario where the UAV can land on an Unmanned Ground Vehicle (UGV) and recharge the onboard battery. The UGV can also recharge the UAV while transporting the UAV to the next take-off site. We present an algorithm to solve a new variant of the area coverage problem that takes into account this symbiotic UAV and UGV system. The input consists of a set of boustrophedon cells — rectangular strips whose width is equal to the field-of-view of the sensor on the UAV. The goal is to find a tour for the UAV that visits and covers all cells in minimum time. This includes flight time for visiting and covering all cells, recharging time, as well as the take-off and landing times. We show how to reduce this problem to a known NP-hard problem, Generalized Traveling Salesperson Problem (GTSP). Given an optimal GTSP solver, our approach finds the optimal coverage paths for the UAV and UGV. We evaluate our algorithm through simulations and
+proof-of-concept experiments.
